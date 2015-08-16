@@ -11,3 +11,5 @@ From these e-mails Santiago will approve and provide a link to a reimbursement f
 Ultimately CartoDB expects each person should have $4.00 worth of pizza. For example: If you expect 20 attendees, you have a limit of $80.  
 
 Enjoy the :pizza:. Yum!
+
+P.S. Here's the [original issue](https://github.com/maptime/maptime-admin/issues/113) filed by Taylor on June 13th, for reference.
