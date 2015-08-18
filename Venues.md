@@ -15,3 +15,6 @@ Finding good, reliable venues and returning to them often is key for minimizing 
 - **Address**: ...St. Paul
 - **Details**: ...
 - **Contact**: ...
+
+### Other Notes:
+- CoCo Uptown and Downtown (Minneapolis) are available to us for meetups. The St. Paul location is not.
