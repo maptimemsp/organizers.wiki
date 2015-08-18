@@ -8,7 +8,9 @@ Maptime organizers need to e-mail Santiago at santiago@cartodb.com **at least 1 
 
 From these e-mails Santiago will approve the request and provide a link to a [reimbursement Google form](https://cartodb.wufoo.com/forms/maptime-sponsorship-form) with additional instructions. Please don't hesitate to e-mail him with any questions.
 
-Ultimately CartoDB expects each person should have $4.00 worth of pizza. For example: If you expect 20 attendees, you have a limit of $80.  Include plates, napkins, drinks, and utensils when you purchase the 'za, and **don't forget to take a picture of the receipt for reimbursement!**
+Ultimately CartoDB expects each person should have $4.00 worth of pizza. For example: If you expect 20 attendees, you have a limit of $80.  
+
+Include plates, napkins, drinks, and utensils when you purchase the 'za, and **don't forget to take a picture of the receipt for reimbursement!** All reimbursements **must be submitted within one week of the event.**
 
 Reimbursement can take up to two weeks, and is distributed electronically through PayPal.
 
