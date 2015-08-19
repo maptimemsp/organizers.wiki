@@ -22,7 +22,6 @@ Finding good, reliable venues and returning to them often is key for minimizing 
 - **Map** (for http://maptime.io/msp site): 
 ```
 <iframe width="100%" height="500px" frameborder="0" src="https://a.tiles.mapbox.com/v4/flatlandmaps.mn679c1h/attribution,zoompan.html?access_token=pk.eyJ1IjoiZmxhdGxhbmRtYXBzIiwiYSI6IldOSXVCWWMifQ.HhYmSncMHxdF_TGZbXo9sQ"></iframe>
-
 ```
 
 ### Other Notes:
