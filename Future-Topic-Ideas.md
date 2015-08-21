@@ -2,6 +2,6 @@
 
 * Pitch a Problem
 * Hand drawn maps
-* Typography
+* Typography (*proposed for September*)
 * Make a simple web map
 * Mapping with D3.js
