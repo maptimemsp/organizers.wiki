@@ -12,3 +12,6 @@ To display a sponsor on our MeetUp site, we can easily [add them in](http://www.
 * What they helped contribute towards,
 * Their website (if applicable), and
 * Their logo (if applicable).
+
+## Sponsorship Request Template
+*In progress*
