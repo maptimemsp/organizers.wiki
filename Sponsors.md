@@ -17,5 +17,10 @@ To display a sponsor on our MeetUp site, we can easily [add them in](http://www.
 * Their website (if applicable), and
 * Their logo (if applicable).
 
-## Sponsorship Request Template
-*In progress*
+## Sponsorship Request Template (*Note: This section is still a work in progress*)
+
+### Include the following information in the request:
+* Sponsorship request text (e.g. why we need sponsors, the benefits of being a sponsor, etc.).
+* Our follow-up process for sponsorship (e.g. Recognition: logo on MeetUp site, slide at future events, etc.).
+* Once the sponsorship is confirmed, provide a means on how to submit their logo to us (also provide a turn-around date so they have expectations on when to expect to see their logo go *live*).
+* Provide a way for sponsors to recieve evidence of their sponsorship for tax purposes.
