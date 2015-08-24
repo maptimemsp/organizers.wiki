@@ -1,6 +1,8 @@
 # Twin Cities Maptime Venues
 Finding good, reliable venues and returning to them often is key for minimizing organizer duties. *There are a lot of groups that use these locations so the lead time on booking a time is growing.* Here are the venue's we've used so far.
 
+CoCo is the only space where there is a set routine in place. There's no other essential information to share about the libraries, to request we need to go to the websites and follow the instructions.
+
 ### Template e-mail requesting space for Events
 * In progress *
 
