@@ -8,17 +8,35 @@ CoCo is the only space where there is a set routine in place. There's no other e
 
 ### CoCo Uptown
 - **Address**: 1010 W Lake St, Suite 100, Minneapolis, MN
+- **Days**: Wednesdays
 - **Details**: Great open space with ample seating, kitchen space, and great wi-fi. Have to let them play a promo video at the beginning. Popular spot for meetups because it's good and free – book early. Have to sign an agreement (I think just once every three months).
 - **Contact**: Tawnee Rebhuhn, tawnee@cocomsp.com
+- **Web**: https://explorecoco.com/locations/uptown
 - **Map** (for http://maptime.io/msp site): 
 ```
 <iframe width="100%" height="500px" frameborder="0" src="https://a.tiles.mapbox.com/v4/hockeyduck30.n4c170co/attribution,zoompan,zoomwheel.html?access_token=pk.eyJ1IjoiaG9ja2V5ZHVjazMwIiwiYSI6InE4cmFHNlUifQ.X5m_TSatNjZs6Vc7B3_m2A"></iframe>
 ```
 
+### CoCo Downtown
+- **Address**:  400 South 4th St, Suite 401, Minneapolis, MN
+- **Days**: Mondays
+- **Details**: Located on the former trading floor of the historic Minneapolis Grain Exchange.
+- **Contact**: Megan Dorn, megan@explorecoco.com
+- **Web**: https://explorecoco.com/locations/downtown
+
+### CoCo Northeast
+_(They haven't yet started making this space available, AFAIK, but they plan to. Contact Megan Dorn for availability.)_
+- **Address**:   1400 Van Buren St NE, Suite 200, Minneapolis, MN
+- **Days**: Tuesdays
+- **Details**:
+- **Contact**: Megan Dorn, megan@explorecoco.com
+- **Web**: https://explorecoco.com/locations/northeast
+
 ### Washburn Library
 - **Address**: 5244 Lyndale Ave S, Minneapolis, MN
 - **Details**: Downstairs room, we do have to be out of the location at the time the library closes which has been an issue for us in the past.
-- **Contact**: ...
+- **Web**: http://www.hclib.org/about/meeting-rooms/washburn/meeting-room
+- **Reservations**: http://host6.evanced.info/melsa/hennepin/roomrequest.asp
 
 ### Highland Park Library
 - **Address**: 1974 Ford Pkwy, Community Room (2nd floor), Saint Paul, MN
