@@ -24,10 +24,10 @@ P.S. Here's the [original issue](https://github.com/maptime/maptime-admin/issues
 
 ### Minneapolis: Uptown (e.g. CoCo Uptown, Walker Library)
 #### [Galatic Pizza](http://galacticpizza.com/menu/specialty-pizzas), 612/824-9100 ($$)
-* Cheese & Roasted Red Peppers
-* Cheese & Sausage
-* Cheese & Pepperoni (x2)
-* Cheese & Marinated Free Range Chicken
+* 14" (large) Cheese & Roasted Red Peppers
+* 14" (large) Cheese & Sausage
+* 14" (large) Cheese & Pepperoni (x2)
+* 14" (large) Cheese & Marinated Free Range Chicken
 
 ### St. Paul: Highland Park (e.g. Highland Park Library)
 #### *To be determined*
