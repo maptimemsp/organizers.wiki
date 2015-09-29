@@ -19,6 +19,13 @@ Hooray, now let's enjoy the :pizza:. Yum!
 P.S. Here's the [original issue](https://github.com/maptime/maptime-admin/issues/113) filed by Taylor on June 13th, for reference.
 
 ## Pizza locations
-### Minneapolis
-#### Uptown (e.g. CoCo Uptown, Walker Library)
-* [Galatic Pizza](http://galacticpizza.com/menu/specialty-pizzas), 612/824-9100
+
+### Minneapolis: Uptown (e.g. CoCo Uptown, Walker Library)
+#### [Galatic Pizza](http://galacticpizza.com/menu/specialty-pizzas), 612/824-9100 ($$)
+* Cheese & Roasted Red Peppers
+* Cheese & Sausage
+* Cheese & Pepperoni (x2)
+* Cheese & Marinated Free Range Chicken
+
+### St. Paul: Highland Park (e.g. Highland Park Library)
+#### *To be determined*
