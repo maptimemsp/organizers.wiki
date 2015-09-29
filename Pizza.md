@@ -1,4 +1,6 @@
-# Pizza a-la-cartoDB Process: 
+# Pizza Ordering
+
+## Pizza a-la-cartoDB Process: 
 Maptime organizers need to e-mail Santiago at santiago@cartodb.com **at least 1 week prior** to the Maptime Meet-up each month and include in the e-mail:
 
 * The full name of the organizer  
