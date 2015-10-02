@@ -3,9 +3,10 @@ Finding good, reliable venues and returning to them often is key for minimizing 
 
 CoCo is the only space where there is a set routine in place. There's no other essential information to share about the libraries, to request we need to go to the websites and follow the instructions.
 
-### Template e-mail requesting space for Events
+## Template e-mail requesting space for Events
 * In progress *
 
+## Minneapolis
 ### CoCo Uptown
 - **Address**: 1010 W Lake St, Suite 100, Minneapolis, MN
 - **Days**: Wednesdays
@@ -49,6 +50,8 @@ _(They haven't yet started making this space available, AFAIK, but they plan to.
 - **Details**: Downstairs room, we do have to be out of the location at the time the library closes which has been an issue for us in the past.
 - **Web**: http://www.hclib.org/about/meeting-rooms/washburn/meeting-room
 - **Reservations**: http://host6.evanced.info/melsa/hennepin/roomrequest.asp
+
+## St. Paul
 
 ### Highland Park Library
 - **Address**: 1974 Ford Pkwy, Community Room (2nd floor), Saint Paul, MN
