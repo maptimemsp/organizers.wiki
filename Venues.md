@@ -17,6 +17,14 @@ CoCo is the only space where there is a set routine in place. There's no other e
 <iframe width="100%" height="500px" frameborder="0" src="https://a.tiles.mapbox.com/v4/hockeyduck30.n4c170co/attribution,zoompan,zoomwheel.html?access_token=pk.eyJ1IjoiaG9ja2V5ZHVjazMwIiwiYSI6InE4cmFHNlUifQ.X5m_TSatNjZs6Vc7B3_m2A"></iframe>
 ```
 
+## Walker Library
+- **Address**: 
+- **Details**:
+- **Contact**:
+- **Web**:
+- **Room**: Calhoun Room
+- **Technology**: Projector in room, they have a standard HDMI connector cable.
+
 ### CoCo Downtown
 - **Address**:  400 South 4th St, Suite 401, Minneapolis, MN
 - **Days**: Mondays
