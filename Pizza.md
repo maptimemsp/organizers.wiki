@@ -30,4 +30,7 @@ P.S. Here's the [original issue](https://github.com/maptime/maptime-admin/issues
 * 14" (large) Cheese & Marinated Free Range Chicken
 
 ### St. Paul: Highland Park (e.g. Highland Park Library)
-#### *To be determined*
+#### [Domino's Pizza](http://dominos.com), 651/698-3030  ($)
+
+#### [Pieology Pizza](http://www.pieology.com), 651/340-4096 ($$)
+**_Note: Carry-out only_**
