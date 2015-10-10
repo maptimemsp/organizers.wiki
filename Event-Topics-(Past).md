@@ -1,6 +1,7 @@
 # Past Event Topics
 
 ## 2015
+**October**: Favorite Resources and Maps  
 **September**: Typography & Cartography    
 **August**: Collaborative Work Session (GitHub, part 2)  
 **July**: GitHub  
