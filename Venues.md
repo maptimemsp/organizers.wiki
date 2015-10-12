@@ -56,7 +56,7 @@ _(They haven't yet started making this space available, AFAIK, but they plan to.
 ### Highland Park Library
 - **Address**: 1974 Ford Pkwy, Community Room (2nd floor), Saint Paul, MN
 - **Details**: Tight space for large crowds, but a nice intimate setting. A good central location for Minneapolis/St. Paul. Lots of natural light comes in, which can make it hard if the focus of the meeting is on a presentation.
-- **Contact**: ...
+- **Contact**: branch.highland@ci.stpaul.mn.us  
 - **Room Capacity**: 42
 - **Map** (for http://maptime.io/msp site): 
 ```
