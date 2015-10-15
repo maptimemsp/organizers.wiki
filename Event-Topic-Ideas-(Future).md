@@ -13,3 +13,4 @@
 * Freeware demos: CartoDB, Tilemill, etc.
 * Extent a [Maplift](http://nacis.org/maplift) event (NACIS effort August 28 - September 4th). (*proposed by [Taylor](http://github.com/mtaylorlong)*)
 * [Missing Maps](http://www.missingmaps.org)
+* Tour the U of M map library, *proposed by Ryan Mattke*
