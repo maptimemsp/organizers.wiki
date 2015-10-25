@@ -26,11 +26,18 @@ P.S. Here's the [original issue](https://github.com/maptime/maptime-admin/issues
 #### [Galatic Pizza](http://galacticpizza.com/menu/specialty-pizzas), 612/824-9100 ($$)
 * 14" (large) Cheese & Roasted Red Peppers
 * 14" (large) Cheese & Sausage
-* 14" (large) Cheese & Pepperoni (x2)
+* 14" (large) Cheese & Pepperoni (**x2**)
 * 14" (large) Cheese & Marinated Free Range Chicken
 
 ### St. Paul: Highland Park (e.g. Highland Park Library)
-#### [Domino's Pizza](http://dominos.com), 651/698-3030  ($)
+#### [Domino's Pizza](http://dominos.com) ([order tracker](https://www.dominos.com/en/pages/tracker)), 651/698-3030  ($)
+* Large (14") Hand Tossed Wisconsin 6 Cheese Pizza (**x2**)  
+* Large (14") Hand Tossed Honolulu Hawaiian Pizza (**x2**)  
+* Large (14") Hand Tossed Buffalo Chicken Pizza (*no onions*)  
+* Large (14") Hand Tossed Meatzza Feast® (**x2**)
+* 2-Liter Coke  
+* 2-Liter Diet Coke  
+* 2-Liter Sprite  
 
 #### [Pieology Pizza](http://www.pieology.com), 651/340-4096 ($$)
 **_Note: Carry-out only_**
