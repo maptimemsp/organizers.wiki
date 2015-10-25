@@ -19,11 +19,12 @@ CoCo is the only space where there is a set routine in place. There's no other e
 ```
 
 ## Walker Library
-- **Address**: 
-- **Details**:
-- **Contact**:
-- **Web**:
-- **Room**: Calhoun Room
+- **Address**: 2880 Hennepin Ave, Minneapolis, MN  
+- **Details**: Located in Uptown Minneapolis. There is pay parking (underground garage), check out the [pricing](http://www.hclib.org/about/locations/walker-parking).  
+- **Contact**: [Hennepin County Library](http://www.hclib.org/contact)  
+- **Web**: [Reservations](http://host6.evanced.info/melsa/hennepin/roomrequest.asp?&AllBranchRoomsChecked=1&libnum=24&vm=d&room=68)  
+- **Room**: [Calhoun Room](http://www.hclib.org/about/meeting-rooms/walker/calhoun-meeting-room)    
+- **Capacity**: 10-49
 - **Technology**: Projector in room, they have a standard HDMI connector cable.
 - **Map** (for http://maptime.io/msp site):
 ```
@@ -65,4 +66,5 @@ _(They haven't yet started making this space available, AFAIK, but they plan to.
 ```
 
 ### Other Notes:
-- CoCo Uptown and Downtown (Minneapolis) are available to us for meetups. CoCo's St. Paul location is not.
+- CoCo Uptown and Downtown (Minneapolis) are available to us for meetups. CoCo's St. Paul location is not.  
+- Check out the [Wilder Foundation](http://www.wilder.org/Community-Leadership/Meeting-Space/Pages/default.aspx?gclid=Cj0KEQjw-7GxBRCL_Kq6mZSHvdsBEiQA7r8VhHW5PAMCFV9mcYfemFreetEc9TLAq611IBvaqaO3j3gaAuWy8P8HAQ), located in St. Paul. [e.g. *Frogtown Room* (projector + 24 ppl. max.) or *Summit-University Room* (projector + max 26 ppl. max.)].
