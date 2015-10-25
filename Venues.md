@@ -67,4 +67,8 @@ _(They haven't yet started making this space available, AFAIK, but they plan to.
 
 ### Other Notes:
 - CoCo Uptown and Downtown (Minneapolis) are available to us for meetups. CoCo's St. Paul location is not.  
-- Check out the [Wilder Foundation](http://www.wilder.org/Community-Leadership/Meeting-Space/Pages/default.aspx?gclid=Cj0KEQjw-7GxBRCL_Kq6mZSHvdsBEiQA7r8VhHW5PAMCFV9mcYfemFreetEc9TLAq611IBvaqaO3j3gaAuWy8P8HAQ), located in St. Paul. [e.g. *Frogtown Room* (projector + 24 ppl. max.) or *Summit-University Room* (projector + max 26 ppl. max.)].
+- Check out the [Wilder Foundation](http://www.wilder.org/Community-Leadership/Meeting-Space/Pages/default.aspx?gclid=Cj0KEQjw-7GxBRCL_Kq6mZSHvdsBEiQA7r8VhHW5PAMCFV9mcYfemFreetEc9TLAq611IBvaqaO3j3gaAuWy8P8HAQ), located in St. Paul. [e.g. *Frogtown Room* (projector + 24 ppl. max.) or *Summit-University Room* (projector + max 26 ppl. max.)].  
+- Check out [Saint Anthony Park Library](http://www.sppl.org/about/locations/saint-anthony-park) in St. Paul.
+  - Phone: 651-642-0411
+  - E-mail: branch.stanthony@ci.stpaul.mn.us
+  - Room capacity: 60
