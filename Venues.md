@@ -56,7 +56,9 @@ _(They haven't yet started making this space available, AFAIK, but they plan to.
 
 ### Highland Park Library
 - **Address**: 1974 Ford Pkwy, Community Room (2nd floor), Saint Paul, MN
-- **Details**: Tight space for large crowds, but a nice intimate setting. A good central location for Minneapolis/St. Paul. Lots of natural light comes in, which can make it hard if the focus of the meeting is on a presentation. **There is a projector/cords (HDMI/VGA/USB), but we should provide our own, if we can**.
+- **Details**: Tight space for large crowds, but a nice intimate setting. A good central location for Minneapolis/St. Paul. Lots of natural light comes in, which can make it hard if the focus of the meeting is on a presentation. 
+- **Projector**: There is a projector and hook-up cords (HDMI/VGA/USB), but we might want to have another projector on us, just in case.  
+- **Wifi**: Connect through Library, there is no secure password. Although many PC's have issues connecting at the facility, so be prepared for a slower connection.  
 - **Contact**: branch.highland@ci.stpaul.mn.us
 - **Reservations**: Fill out the [Application for Use form](http://www.sppl.org/sites/default/files/rcl/pdf/forms/meeting_room_application.pdf) and snail mail it in.  
 - **Room Capacity**: 42 (but our "recommended capacity" is 30).
