@@ -15,3 +15,4 @@
 * [Missing Maps](http://www.missingmaps.org)
 * Tour the U of M map library, *proposed by Ryan Mattke*
 * hold a joint meeting with Open Twin Cities (coordinate with @linkalis)  *Maybe January?*
+* Mapbox Studio - How to make your own custom basemap from start to finish (*proposed by Kitty*)
