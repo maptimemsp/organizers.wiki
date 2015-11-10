@@ -16,3 +16,4 @@
 * Tour the U of M map library, *proposed by Ryan Mattke*
 * hold a joint meeting with Open Twin Cities (coordinate with @linkalis)  *Maybe January?*
 * Mapbox Studio - How to make your own custom basemap from start to finish (*proposed by Kitty*)
+* Map Crafts (*proposed by Brad Neuhauser*), potential presentation from Anne Morris? (a GIS Day topic for MPCA in 2015)
