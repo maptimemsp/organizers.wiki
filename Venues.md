@@ -7,7 +7,8 @@ CoCo is the only space where there is a set routine in place. There's no other e
 *In progress*
 
 ## Minneapolis
-### CoCo Uptown (*Space requires a fee starting January 2016*)
+### ~~CoCo Uptown~~  
+#### *Space requires a fee starting January 2016*  
 - **Address**: 1010 W Lake St, Suite 100, Minneapolis, MN
 - **Days**: Wednesdays
 - **Details**: Great open space with ample seating, kitchen space, and great wi-fi. Have to let them play a promo video at the beginning. Popular spot for meetups because it's good and free – book early. Have to sign an agreement (I think just once every three months).
@@ -53,6 +54,18 @@ _(They haven't yet started making this space available, AFAIK, but they plan to.
 - **Reservations**: http://host6.evanced.info/melsa/hennepin/roomrequest.asp
 
 ## St. Paul
+
+### Department of Revenue, Stassen Building
+- **Address**: 600 North Robert Street, Skjegstad Room (#2000), Saint Paul, MN
+- **Details**: Large-capacity room. A good lunch locale. Lots of windows/natural light.
+- **Projector**: In-house with all cable hook-ups.
+- **Wifi**: 
+- **Contact**: Kent Treichel, Kent.Treichel@state.mn.us
+- **Transit**: [Robert Street Station](http://www.metrotransit.org/robert-street-station) and [Parking/directions](http://www.revenue.state.mn.us/about_us/Pages/directions.aspx)
+- **Map** (for http://maptime.io/msp site): 
+```
+<iframe width="100%" height="500px" frameborder="0" src="https://a.tiles.mapbox.com/v4/hockeyduck30.o7gn786i/attribution,zoompan,zoomwheel.html?access_token=pk.eyJ1IjoiaG9ja2V5ZHVjazMwIiwiYSI6InE4cmFHNlUifQ.X5m_TSatNjZs6Vc7B3_m2A#17/44.95390/-93.09663"></iframe>
+```
 
 ### Highland Park Library
 - **Address**: 1974 Ford Pkwy, Community Room (2nd floor), Saint Paul, MN
