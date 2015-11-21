@@ -1,6 +1,11 @@
 # Past Event Topics
 
+## 2016
+**January**: Python
+
 ## 2015
+**December**: OSM Edit-a-thon
+**November**: Pointclouds
 **October**: Favorite Resources and Maps  
 **September**: Typography & Cartography    
 **August**: Collaborative Work Session (GitHub, part 2)  
