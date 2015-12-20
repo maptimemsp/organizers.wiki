@@ -9,12 +9,12 @@ CoCo is the only space where there is a set routine in place. There's no other e
 ## Minneapolis
 ### ~~CoCo Uptown~~  
 #### *Space requires a fee starting January 2016*  
-- **Address**: 1010 W Lake St, Suite 100, Minneapolis, MN
-- **Days**: Wednesdays
-- **Details**: Great open space with ample seating, kitchen space, and great wi-fi. Have to let them play a promo video at the beginning. Popular spot for meetups because it's good and free – book early. Have to sign an agreement (I think just once every three months).
-- **Contact**: Tawnee Rebhuhn, tawnee@cocomsp.com
-- **Web**: https://explorecoco.com/locations/uptown
-- **Map** (for http://maptime.io/msp site): 
+- ~~**Address**: 1010 W Lake St, Suite 100, Minneapolis, MN~~
+- ~~**Days**: Wednesdays~~
+- ~~**Details**: Great open space with ample seating, kitchen space, and great wi-fi. Have to let them play a promo video at the beginning. Popular spot for meetups because it's good and free – book early. Have to sign an agreement (I think just once every three months).~~
+- ~~**Contact**: Tawnee Rebhuhn, tawnee@cocomsp.com~~
+- ~~**Web**: https://explorecoco.com/locations/uptown~~
+- ~~**Map** (for http://maptime.io/msp site):~~ 
 ```
 <iframe width="100%" height="500px" frameborder="0" src="https://a.tiles.mapbox.com/v4/hockeyduck30.n4c170co/attribution,zoompan,zoomwheel.html?access_token=pk.eyJ1IjoiaG9ja2V5ZHVjazMwIiwiYSI6InE4cmFHNlUifQ.X5m_TSatNjZs6Vc7B3_m2A"></iframe>
 ```
