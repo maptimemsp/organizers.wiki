@@ -2,7 +2,18 @@
 Finding good, reliable venues and returning to them often is key for minimizing organizer duties. *There are a lot of groups that use these locations so the lead time on booking a time is growing.* Here are the venue's we've used so far:
 
 ## Template e-mail requesting space for Events
-*In progress*
+*Below is an example used when communicating with the St. Paul public libraries, as they do not have an online reservation process:*
+
+Hello,
+
+I am interested in booking your **RoomName** for approximately **_##_** participants for a [Maptime MSP](http://www.meetup.com/maptimemsp) MeetUp event in **early-to-mid MonthName**. 
+
+In particular I am looking at **Tuesday, Month Xth** from **5:00 - 7:45 pm**. Would that date and time be available at your facility? 
+
+If it is unavailable on that date and time, would you be able to send me a few weekday availabilities from 5:00 - 7:45 pm you have in the month of **_Month_** (preferably the second and third weeks)?
+
+Sincerely,  
+**YourName**  
 
 ## Minneapolis
 
