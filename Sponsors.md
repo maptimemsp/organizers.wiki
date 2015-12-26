@@ -1,9 +1,10 @@
 # Sponsors
 
 ## Ongoing Costs
-1. MeetUp: ~$15/month
-2. Pizza, Drinks, Plates/Silverware/Napkins: Provided through 2015, courtesy of CartoDB. Please See the [Pizza wiki site](../wiki/Pizza) for more information.
-3. Stickers: $100 for 200 stickers
+* **MeetUp.com**: ~$15/month
+* **Pizza and beverages**: ~$120/month (approx. $4 per person/month). Provided until mid-2016, courtesy of CartoDB. Please see the [Pizza wiki site](../wiki/Pizza) for more information.
+* **Plates, napkins, cups, and silverware**: ~$5/month
+* **Stickers**: ~$150/year (last ordered: Spring 2015, $125 for 200 stickers)
 
 ## How to Accept Sponsors
 If we want to accept donations from members and sponsors, the MeetUp organizer needs so set up a [WePay account](http://www.meetup.com/MaptimeMSP/manage/contributions) (on MeetUp).
