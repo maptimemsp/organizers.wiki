@@ -32,20 +32,20 @@ CoCo is the only space where there is a set routine in place. There's no other e
 <iframe width="100%" height="500px" frameborder="0" src="https://a.tiles.mapbox.com/v4/hockeyduck30.ncl3fed4/attribution,zoompan,zoomwheel.html?access_token=pk.eyJ1IjoiaG9ja2V5ZHVjazMwIiwiYSI6InE4cmFHNlUifQ.X5m_TSatNjZs6Vc7B3_m2A"></iframe>
 ```
 
-### CoCo Downtown
-- **Address**:  400 South 4th St, Suite 401, Minneapolis, MN
-- **Days**: Mondays
-- **Details**: Located on the former trading floor of the historic Minneapolis Grain Exchange.
-- **Contact**: Megan Dorn, megan@explorecoco.com
-- **Web**: https://explorecoco.com/locations/downtown
+### ~~CoCo Downtown~~
+#### *Space requires a fee starting January 2016*  
+- ~~**Address**:  400 South 4th St, Suite 401, Minneapolis, MN~~
+- ~~**Days**: Mondays~~
+- ~~**Details**: Located on the former trading floor of the historic Minneapolis Grain Exchange.~~
+- ~~**Contact**: Megan Dorn, megan@explorecoco.com~~
+- ~~**Web**: https://explorecoco.com/locations/downtown~~
 
-### CoCo Northeast
-_(They haven't yet started making this space available, AFAIK, but they plan to. Contact Megan Dorn for availability.)_
-- **Address**:   1400 Van Buren St NE, Suite 200, Minneapolis, MN
-- **Days**: Tuesdays
-- **Details**:
-- **Contact**: Megan Dorn, megan@explorecoco.com
-- **Web**: https://explorecoco.com/locations/northeast
+### ~~CoCo Northeast~~
+#### *Space requires a fee starting January 2016*  
+- ~~**Address**:   1400 Van Buren St NE, Suite 200, Minneapolis, MN~~
+- ~~**Days**: Tuesdays~~
+- ~~**Contact**: Megan Dorn, megan@explorecoco.com~~
+- ~~**Web**: https://explorecoco.com/locations/northeast~~
 
 ### Washburn Library
 - **Address**: 5244 Lyndale Ave S, Minneapolis, MN
@@ -81,7 +81,7 @@ _(They haven't yet started making this space available, AFAIK, but they plan to.
 ```
 
 ### Other Notes:
-- CoCo Uptown and Downtown (Minneapolis) are available to us for meetups. CoCo's St. Paul location is not.  
+- CoCo hosting is no longer free for our use, but we can still reserve the space if we can get a sponsor/sponsor funding.
 - Check out the [Wilder Foundation](http://www.wilder.org/Community-Leadership/Meeting-Space/Pages/default.aspx?gclid=Cj0KEQjw-7GxBRCL_Kq6mZSHvdsBEiQA7r8VhHW5PAMCFV9mcYfemFreetEc9TLAq611IBvaqaO3j3gaAuWy8P8HAQ), located in St. Paul. [e.g. *Frogtown Room* (projector + 24 ppl. max.) or *Summit-University Room* (projector + max 26 ppl. max.)].  
 - Check out [Saint Anthony Park Library](http://www.sppl.org/about/locations/saint-anthony-park) in St. Paul.
   - Phone: 651-642-0411
