@@ -1,7 +1,7 @@
 # Past Event Topics  
 
 ## 2016  
-**February**: Cartography
+**February**: Cartography  
 **January**: Python  
 
 ## 2015
