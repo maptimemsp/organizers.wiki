@@ -17,3 +17,8 @@
 * hold a joint meeting with Open Twin Cities (coordinate with @linkalis)  *Maybe January?*
 * Mapbox Studio - How to make your own custom basemap from start to finish (*proposed by Kitty*)
 * Map Crafts (*proposed by Brad Neuhauser*), potential presentation from Anne Morris? (a GIS Day topic for MPCA in 2015)
+* Git / Github Redux *suggested at 1/2016 Mtg*
+* Field Data Collection
+* Bike routes, realtime data for bike routing, bikes, bikes, bikes
+* Quad / UAV Data collection
+    * Jennifer C suggested U of M UAS lab
