@@ -33,6 +33,7 @@ Sincerely,
 ### Washburn Library
 - **Address**: 5244 Lyndale Ave S, Minneapolis, MN
 - **Details**: Downstairs room, we do have to be out of the location at the time the library closes which has been an issue for us in the past.
+- **Technology**: There is a *no projector available*, but there is a pull-down screen if we bring our own along!
 - **Web**: http://www.hclib.org/about/meeting-rooms/washburn/meeting-room
 - **Reservations**: http://host6.evanced.info/melsa/hennepin/roomrequest.asp
 
@@ -68,7 +69,7 @@ Sincerely,
 ### Department of Revenue, Stassen Building
 - **Address**: 600 North Robert Street, Skjegstad Room (#2000), Saint Paul, MN
 - **Details**: Large-capacity room. A good lunch locale. Lots of windows/natural light.
-- **Projector**: In-house with all cable hook-ups.
+- **Technology**: In-house with all cable hook-ups.
 - **Wifi**: 
 - **Contact**: Kent Treichel, Kent.Treichel@state.mn.us
 - **Transit**: [Robert Street Station](http://www.metrotransit.org/robert-street-station) and [Parking/directions](http://www.revenue.state.mn.us/about_us/Pages/directions.aspx)
@@ -80,7 +81,7 @@ Sincerely,
 ### Highland Park Library
 - **Address**: 1974 Ford Pkwy, Community Room (2nd floor), Saint Paul, MN
 - **Details**: Tight space for large crowds, but a nice intimate setting. A good central location for Minneapolis/St. Paul. Lots of natural light comes in, which can make it hard if the focus of the meeting is on a presentation. 
-- **Projector**: There is a projector and hook-up cords (HDMI/VGA/USB), but we might want to have another projector on us, just in case.  
+- **Technology**: There is a projector and hook-up cords (HDMI/VGA/USB), but we might want to have another projector on us as a backup, just in case.  
 - **Wifi**: Connect through Library, there is no secure password. Although many PC's have issues connecting at the facility, so be prepared for a slower connection.  
 - **Contact**: branch.highland@ci.stpaul.mn.us
 - **Reservations**: Fill out the [Application for Use form](http://www.sppl.org/sites/default/files/rcl/pdf/forms/meeting_room_application.pdf) and either e-mail or snail mail it in.  
@@ -92,7 +93,7 @@ Sincerely,
 
 ### Saint Anthony Park Library
 - **Address**: 2245 Como Ave, Meeting Room, Saint Paul, MN
-- **Projector**: There is a **no projector available**, but there is a pull-down screen if we bring our own along!
+- **Technology**: There is a *no projector available*, but there is a pull-down screen if we bring our own along!
 - **Wifi**: Connect through Library, there is no secure password. Although some PC's have issues connecting at the facility, so be prepared for a slower connection.  
 - **Contact**: branch.stanthony@ci.stpaul.mn.us, or via phone at 651-642-0411.
 - **Reservations**: Fill out the [Application for Use form](http://www.sppl.org/sites/default/files/rcl/pdf/forms/meeting_room_application.pdf) and either e-mail or snail mail it in.  
