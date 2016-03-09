@@ -26,7 +26,7 @@ Sincerely,
 - **Capacity**: 10-49
 - **Technology**: Projector in room, they have a standard HDMI connector cable.
 - **Map** (for http://maptime.io/msp site):
-```
+```html
 <iframe width="100%" height="500px" frameborder="0" src="https://a.tiles.mapbox.com/v4/hockeyduck30.ncl3fed4/attribution,zoompan,zoomwheel.html?access_token=pk.eyJ1IjoiaG9ja2V5ZHVjazMwIiwiYSI6InE4cmFHNlUifQ.X5m_TSatNjZs6Vc7B3_m2A"></iframe>
 ```
 
@@ -35,7 +35,11 @@ Sincerely,
 - **Details**: Downstairs room, we do have to be out of the location at the time the library closes which has been an issue for us in the past.
 - **Technology**: There is a *no projector available*, but there is a pull-down screen if we bring our own along!
 - **Web**: http://www.hclib.org/about/meeting-rooms/washburn/meeting-room
-- **Reservations**: http://host6.evanced.info/melsa/hennepin/roomrequest.asp
+- **Reservations**: http://host6.evanced.info/melsa/hennepin/roomrequest.asp  
+- **Map** (for http://maptime.io/msp site):
+```html
+<iframe width='100%' height='500px' frameBorder='0' src='https://a.tiles.mapbox.com/v4/hockeyduck30.pc1gp5cd/attribution,zoompan,zoomwheel,share.html?access_token=pk.eyJ1IjoiaG9ja2V5ZHVjazMwIiwiYSI6InE4cmFHNlUifQ.X5m_TSatNjZs6Vc7B3_m2A'></iframe>
+```
 
 ### ~~CoCo Uptown~~  
 #### *Space requires a fee starting January 2016*  
@@ -45,7 +49,7 @@ Sincerely,
 - **Contact**: Tawnee Rebhuhn, tawnee@cocomsp.com  
 - **Web**: https://explorecoco.com/locations/uptown  
 - **Map** (for http://maptime.io/msp site):  
-```
+```html
 <iframe width="100%" height="500px" frameborder="0" src="https://a.tiles.mapbox.com/v4/hockeyduck30.n4c170co/attribution,zoompan,zoomwheel.html?access_token=pk.eyJ1IjoiaG9ja2V5ZHVjazMwIiwiYSI6InE4cmFHNlUifQ.X5m_TSatNjZs6Vc7B3_m2A"></iframe>
 ```
 
@@ -74,7 +78,7 @@ Sincerely,
 - **Contact**: Kent Treichel, Kent.Treichel@state.mn.us
 - **Transit**: [Robert Street Station](http://www.metrotransit.org/robert-street-station) and [Parking/directions](http://www.revenue.state.mn.us/about_us/Pages/directions.aspx)
 - **Map** (for http://maptime.io/msp site): 
-```
+```html
 <iframe width="100%" height="500px" frameborder="0" src="https://a.tiles.mapbox.com/v4/hockeyduck30.o7gn786i/attribution,zoompan,zoomwheel.html?access_token=pk.eyJ1IjoiaG9ja2V5ZHVjazMwIiwiYSI6InE4cmFHNlUifQ.X5m_TSatNjZs6Vc7B3_m2A#17/44.95390/-93.09663"></iframe>
 ```
 
@@ -87,7 +91,7 @@ Sincerely,
 - **Reservations**: Fill out the [Application for Use form](http://www.sppl.org/sites/default/files/rcl/pdf/forms/meeting_room_application.pdf) and either e-mail or snail mail it in.  
 - **Room Capacity**: 42 (but our "recommended capacity" is 30).
 - **Map** (for http://maptime.io/msp site): 
-```
+```html
 <iframe width="100%" height="500px" frameborder="0" src="https://a.tiles.mapbox.com/v4/flatlandmaps.mn679c1h/attribution,zoompan.html?access_token=pk.eyJ1IjoiZmxhdGxhbmRtYXBzIiwiYSI6IldOSXVCWWMifQ.HhYmSncMHxdF_TGZbXo9sQ"></iframe>
 ```
 
@@ -99,7 +103,7 @@ Sincerely,
 - **Reservations**: Fill out the [Application for Use form](http://www.sppl.org/sites/default/files/rcl/pdf/forms/meeting_room_application.pdf) and either e-mail or snail mail it in.  
 - **Room Capacity**: 60 (large, open space with many tables and chairs we can setup).
 - **Map** (for http://maptime.io/msp site): 
-```
+```html
 <iframe width='100%' height='500px' frameBorder='0' src='https://a.tiles.mapbox.com/v4/hockeyduck30.ohg2fp96/attribution,zoompan.html?access_token=pk.eyJ1IjoiaG9ja2V5ZHVjazMwIiwiYSI6InE4cmFHNlUifQ.X5m_TSatNjZs6Vc7B3_m2A'></iframe>
 ```
 
