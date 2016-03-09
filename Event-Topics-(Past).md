@@ -1,7 +1,7 @@
 # Past Event Topics  
 
 ## 2016  
-**March**: What Are We Are Working On (Project time/OSM editing)
+**March**: What Are We Are Working On (Project time/OSM editing)  
 **February**: Cartography  
 **January**: Python  
 
