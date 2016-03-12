@@ -1,6 +1,9 @@
 # Past Event Topics  
 
 ## 2016  
+**June (_tentative_)**: Hand-drawn maps  
+**May**: John R. Borchert Map Library Tour  
+**April**: CartoDB  
 **March**: What Are We Are Working On (Project time/OSM editing)  
 **February**: Cartography  
 **January**: Python  
