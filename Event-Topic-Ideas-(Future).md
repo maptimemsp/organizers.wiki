@@ -1,7 +1,7 @@
 ## Future Topic Ideas for Maptime Events
 
 * Pitch a Problem
-* Hand drawn maps
+* ~~Hand drawn maps~~ *May 2016*
 * Make a simple web map
 * Mapping with D3.js
 * An Introduction to QGIS (*proposed by [Philippe Le Grand](https://github.com/AEMPhil)*)
@@ -13,8 +13,8 @@
 * Freeware demos: CartoDB, Tilemill, etc.
 * Extent a [Maplift](http://nacis.org/maplift) event (NACIS effort August 28 - September 4th). (*proposed by [Taylor](http://github.com/mtaylorlong)*)
 * [Missing Maps](http://www.missingmaps.org)
-* Tour the U of M map library, *proposed by Ryan Mattke*
-* hold a joint meeting with Open Twin Cities (coordinate with @linkalis)  *Maybe January?*
+* ~~Tour the U of M map library, proposed by Ryan Mattke~~ *May 2016*
+* Hold a joint meeting with Open Twin Cities (coordinate with @linkalis and @wbushey)  *Maybe July 2016?*
 * Mapbox Studio - How to make your own custom basemap from start to finish (*proposed by Kitty*)
 * Map Crafts (*proposed by Brad Neuhauser*), potential presentation from Anne Morris? (a GIS Day topic for MPCA in 2015)
 * Git / Github Redux *suggested at 1/2016 Mtg*
