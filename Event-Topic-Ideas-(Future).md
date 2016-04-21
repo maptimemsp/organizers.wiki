@@ -22,3 +22,5 @@
 * Bike routes, realtime data for bike routing, bikes, bikes, bikes
 * Quad / UAV Data collection
     * Jennifer C suggested U of M UAS lab
+* wq.io - Open Source Framework for data collection (citizen science) Andrew Sheppard of Houston Engineering (suggested by Brian Fischer)
+    * https://wq.io/
