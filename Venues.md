@@ -41,6 +41,17 @@ Sincerely,
 <iframe width='100%' height='500px' frameBorder='0' src='https://a.tiles.mapbox.com/v4/hockeyduck30.pc1gp5cd/attribution,zoompan,zoomwheel,share.html?access_token=pk.eyJ1IjoiaG9ja2V5ZHVjazMwIiwiYSI6InE4cmFHNlUifQ.X5m_TSatNjZs6Vc7B3_m2A'></iframe>
 ```
 
+### Wilson Library (University of Minnesota Campus)
+- **Address**: 309 19th Avenue South, Minneapolis, MN
+- **Details**: Located in the sub-basement.
+- **Technology**: Unknown
+- **Web**: https://www.lib.umn.edu/borchert/about  
+- **Reservations**: Contact [Ryan Mattke](mailto:matt0089@umn.edu)
+- **Map** (for http://maptime.io/msp site):
+```html
+<iframe width='100%' height='500px' frameBorder='0' src='https://a.tiles.mapbox.com/v4/hockeyduck30.00k8p0kf/attribution,zoompan,zoomwheel.html?access_token=pk.eyJ1IjoiaG9ja2V5ZHVjazMwIiwiYSI6InE4cmFHNlUifQ.X5m_TSatNjZs6Vc7B3_m2A'></iframe>
+```
+
 ### ~~CoCo Uptown~~  
 #### *Space requires a fee starting January 2016*  
 - **Address**: 1010 W Lake St, Suite 100, Minneapolis, MN  
