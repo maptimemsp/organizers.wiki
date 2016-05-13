@@ -8,6 +8,7 @@
 * [Maptime MSP](/maptimemsp/organizers/wiki/Graphics)  
 
 ### Logistics  
+* [Events](/maptimemsp/organizers/wiki/Event-Logistics)
 * [Pizza](/maptimemsp/organizers/wiki/Pizza)
 * [Venues](/maptimemsp/organizers/wiki/Venues)
 
