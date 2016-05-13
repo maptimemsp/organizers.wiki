@@ -1,5 +1,3 @@
-# Event Logistics
-
 ## One month before the event
 1. **Confirm the date and time with the hosting facility**. Ask the host contact if there is anything we should be aware of so we can inform the group of anything at the last minute. If unknown, check with the location to ensure we have a projector, and what cables, if any, are available to us. Record available projector/cable resources in the Wiki under the location (for future reference).
 2. **Find presenters**.
