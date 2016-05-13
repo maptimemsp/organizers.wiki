@@ -5,12 +5,12 @@
 4. **Update the [maptime.io/msp](http://maptime.io/msp) site** with a new event. 💻 
 
 ## One week before the event
-1. E-mail Santiago to tell him we want to use CartoDB as a 🍕 sponsor (see the **[pizza wiki](https://github.com/maptimemsp/organizers/wiki/Pizza)** page for more information)
-2. Contact presenters to let them know we would like to collect their slides (via URL, PDF, etc.) or get a link or two from them to share with attendees on GitHub after the session.
+1. **Coordinate CartoDB Pizza**. E-mail Santiago to tell him we want to use CartoDB as a 🍕 sponsor (see the **[pizza wiki](https://github.com/maptimemsp/organizers/wiki/Pizza)** page for more information)
+2. **Contact presenters** to let them know we would like to collect their slides (via URL, PDF, etc.) or get a link or two from them to share with attendees on GitHub after the session.
 
 ## A few days before the event
-1. Order the pizza, minimum 24 hours before the event to ensure it gets delivered to us on time. If funds allow, also order drinks go along with the 🍕.
+1. **Order the pizza**, minimum 24 hours before the event to ensure it gets delivered to us on time. If funds allow, also order drinks go along with the 🍕.
 
 ## After the event
-1. Submit receipt from the 🍕  to receive reimbursement from CartoDB.
-2. Return to the top of the list! 👍 
+1. **Submit pizza receipt** from the 🍕  to receive reimbursement from CartoDB.
+2. **Return** to the top of the list! 👍 
