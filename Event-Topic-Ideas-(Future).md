@@ -24,3 +24,4 @@
     * Jennifer C suggested U of M UAS lab
 * wq.io - Open Source Framework for data collection (citizen science) Andrew Sheppard of Houston Engineering (suggested by Brian Fischer)
     * https://wq.io/
+* Accessibility and maps (requested by Michael Moore)
