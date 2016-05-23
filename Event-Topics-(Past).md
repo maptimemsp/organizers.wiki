@@ -2,7 +2,7 @@
 
 ## 2016  
 **July (_tentative_)**: Hand-drawn maps  
-**June**: Open Twin Cities "Map-stravagan­za"- CartoDB and Open Data Hack night
+**June**: Open Twin Cities "Map-stravagan­za"- CartoDB and Open Data Hack night  
 **May**: John R. Borchert Map Library Tour  
 **April**: CartoDB  
 **March**: What Are We Are Working On (Project time/OSM editing)  
