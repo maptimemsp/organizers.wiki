@@ -25,3 +25,4 @@
 * wq.io - Open Source Framework for data collection (citizen science) Andrew Sheppard of Houston Engineering (suggested by Brian Fischer)
     * https://wq.io/
 * Accessibility and maps (requested by Michael Moore)
+* Editing tutorial/session on National Map.  We will work through becoming a National Map Corps volunteer and editing structures in the National Map database.  http://nationalmap.gov/TheNationalMapCorps/  There was a great presentation at UM GeoCon
