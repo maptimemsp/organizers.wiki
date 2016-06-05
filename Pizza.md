@@ -20,16 +20,25 @@ Hooray, now let's enjoy the :pizza:. Yum!
 
 P.S. Here's the [original issue](https://github.com/maptime/maptime-admin/issues/113) filed by Taylor on June 13th, for reference.
 
-## Pizza locations
+# Pizza locations
 
-### Minneapolis: Uptown (e.g. CoCo Uptown, Walker Library)
+## Minneapolis
+### Uptown (e.g. CoCo Uptown, Walker Library)
 #### [Galactic Pizza](http://galacticpizza.com/menu/specialty-pizzas), 612/824-9100 ($$)
 * 14" (large) Cheese & Roasted Red Peppers
 * 14" (large) Cheese & Sausage
 * 14" (large) Cheese & Pepperoni (**x2**)
 * 14" (large) Cheese & Marinated Free Range Chicken
 
-### St. Paul: Highland Park (e.g. Highland Park Library)
+### University of Minnesota Campus (East and West Banks)  
+#### [Mesa Pizza](http://www.mesapizzamn.com/menu.pdf), 612/436-3006 ($$)  
+* 18" Cheese (**x3**)  
+* 18" Pepperoni (**x2**)  
+* 18" Sausage (**x2**)  
+
+## St. Paul
+
+### Highland Park (e.g. Highland Park Library)
 #### [Domino's Pizza](http://dominos.com) ([order tracker](https://www.dominos.com/en/pages/tracker)), 651/698-3030  ($)
 * Large (14") Hand Tossed Wisconsin 6 Cheese Pizza (**x2**)  
 * Large (14") Hand Tossed Honolulu Hawaiian Pizza (**x2**)  
