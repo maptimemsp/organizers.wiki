@@ -108,7 +108,7 @@ Sincerely,
 
 ### Saint Anthony Park Library
 - **Address**: 2245 Como Ave, Meeting Room, Saint Paul, MN
-- **Technology**: There is a *no projector available*, but there is a pull-down screen if we bring our own along!
+- **Technology**: There is a laptop, projector, and all of available wiring within the room (we need to ask staff to unlock it for us).
 - **Wifi**: Connect through Library, there is no secure password. Although some PC's have issues connecting at the facility, so be prepared for a slower connection.  
 - **Contact**: branch.stanthony@ci.stpaul.mn.us, or via phone at 651-642-0411.
 - **Reservations**: Fill out the [Application for Use form](http://www.sppl.org/sites/default/files/rcl/pdf/forms/meeting_room_application.pdf) and either e-mail or snail mail it in.  
