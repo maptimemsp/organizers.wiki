@@ -22,7 +22,19 @@ P.S. Here's the [original issue](https://github.com/maptime/maptime-admin/issues
 
 # Pizza locations
 
-## Minneapolis
+## Minneapolis  
+### South Minneapolis (e.g. Washburn Library)  
+#### [Topper's Pizza](https://www.toppers.com), 612/824-6000 ($$)  
+
+#### [Domino's Pizza](https://dominos.com), 612/920-7171 ($)  
+* Large (14") Hand Tossed Cheese Pizza (**x3**)  
+* Large (14") Hand Tossed Pepperoni Pizza (**x3**)  
+* Large (14") Hand Tossed Ham and Pineapple Pizza (**x2**)      
+* 2-Liter Coke  
+* 2-Liter Sprite 
+* 2-Liter Cherry Coke  
+
+
 ### Uptown (e.g. CoCo Uptown, Walker Library)
 #### [Galactic Pizza](http://galacticpizza.com/menu/specialty-pizzas), 612/824-9100 ($$)
 * 14" (large) Cheese & Roasted Red Peppers
@@ -48,13 +60,14 @@ P.S. Here's the [original issue](https://github.com/maptime/maptime-admin/issues
 * 2-Liter Diet Coke  
 * 2-Liter Sprite  
 
+#### [Pieology Pizza](http://www.pieology.com), 651/340-4096 ($$)
+**_Note: Carry-out only_**
+
 ### Saint Anthony Park (e.g. Saint Anthony Park Library)  
 #### [Domino's Pizza](http://dominos.com) ([order tracker](https://www.dominos.com/en/pages/tracker)), 651/644-3030 ($)  
 * Large (14") Hand Tossed Cheese Pizza (**x3**)  
 * Large (14") Hand Tossed Pepperoni Pizza (**x2**)  
 * Large (14") Hand Tossed Sausage Pizza (**x2**)  
+* Large (14") Hand Tossed Honolulu Hawaiian Pizza (**x1**)  
 * 2-Liter Coke  
 * 2-Liter Sprite  
-
-#### [Pieology Pizza](http://www.pieology.com), 651/340-4096 ($$)
-**_Note: Carry-out only_**
