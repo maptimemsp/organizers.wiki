@@ -49,7 +49,7 @@ P.S. Here's the [original issue](https://github.com/maptime/maptime-admin/issues
 * 2-Liter Sprite  
 
 ### Saint Anthony Park (e.g. Saint Anthony Park Library)  
-### [Domino's Piza](http://dominos.com) ([order tracker](https://www.dominos.com/en/pages/tracker)), 651/644-3030 ($)  
+#### [Domino's Pizza](http://dominos.com) ([order tracker](https://www.dominos.com/en/pages/tracker)), 651/644-3030 ($)  
 * Large (14") Hand Tossed Cheese Pizza (**x3**)  
 * Large (14") Hand Tossed Pepperoni Pizza (**x2**)  
 * Large (14") Hand Tossed Sausage Pizza (**x2**)  
