@@ -6,6 +6,7 @@
 * Mapping with D3.js
 * An Introduction to QGIS (*proposed by [Philippe Le Grand](https://github.com/AEMPhil)*)
 * Talk by [Andy Sturdevant](http://www.minnpost.com/author/andy-sturdevant) of MinnPost.  He writes stories by doing themed walks and drawing maps to go with them. [The Stroll](http://www.minnpost.com/stroll)
+* Andy Sturdevant and Andrew Caddock - One Block Streets  [Andrew's Map](https://www.arcgis.com/apps/webappviewer/index.html?id=6c0667dc3493467e8c4c8c6704efa657&extent=-10391916.7876,5609847.603,-10373571.9008,5618972.2733,102100) and [Andy's Article](https://www.minnpost.com/stroll/2016/09/one-block-streets-little-edits-our-geographical-manuscript)
 * My Favorite Maps, Redoux
 * [Ken and Roberta Avidor](http://avidortravelblog.blogspot.com) travel with their folding bikes and sketch.  Roberta draws maps of some of their adventures.  If we could get them to talk, this would be a good one in St. Paul (where they live).  I heard them on the [Pedal Hub podcast](http://www.mprnews.org/story/2015/04/08/pedal-hub-episode-34).
 * ~~Cartography (Workflow, ArcGIS/QGIS → Illustrator/Inkscape)~~ *January 2016*
