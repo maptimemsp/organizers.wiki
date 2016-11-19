@@ -11,11 +11,11 @@
 * [Ken and Roberta Avidor](http://avidortravelblog.blogspot.com) travel with their folding bikes and sketch.  Roberta draws maps of some of their adventures.  If we could get them to talk, this would be a good one in St. Paul (where they live).  I heard them on the [Pedal Hub podcast](http://www.mprnews.org/story/2015/04/08/pedal-hub-episode-34).
 * ~~Cartography (Workflow, ArcGIS/QGIS → Illustrator/Inkscape)~~ *January 2016*
 * Presentation by Macalester GIS lab instructor Ashley Nepp on cartographic tips & tricks (*proposed by [Jacqueline](https://github.com/jakovarik)*)
-* Freeware demos: CartoDB, Tilemill, etc.
+* Freeware demos: Carto, Tilemill, etc.
 * Extent a [Maplift](http://nacis.org/maplift) event (NACIS effort August 28 - September 4th). (*proposed by [Taylor](http://github.com/mtaylorlong)*)
 * [Missing Maps](http://www.missingmaps.org)
 * ~~Tour the U of M map library, proposed by Ryan Mattke~~ *May 2016*
-* Hold a joint meeting with Open Twin Cities (coordinate with @linkalis and @wbushey)  *Maybe July 2016?*
+* ~~Hold a joint meeting with Open Twin Cities (coordinate with @linkalis and @wbushey)~~  *June 2016*
 * Mapbox Studio - How to make your own custom basemap from start to finish (*proposed by Kitty*)
 * Map Crafts (*proposed by Brad Neuhauser*), potential presentation from Anne Morris? (a GIS Day topic for MPCA in 2015)
 * Git / Github Redux *suggested at 1/2016 Mtg*
