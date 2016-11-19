@@ -1,7 +1,13 @@
 # Past Event Topics  
+## 2017  
+**February**: TBA  
+**January**: TBA  
 
 ## 2016  
-**July (_tentative_)**: Hand-drawn maps  
+**October**: Informal Get-together  
+**September**: What We Are Working On  
+**August**: Open Street Map and Open Data  
+**July**: Hand-drawn maps  
 **June**: Open Twin Cities "Map-stravagan­za"- CartoDB and Open Data Hack night  
 **May**: John R. Borchert Map Library Tour  
 **April**: CartoDB  
