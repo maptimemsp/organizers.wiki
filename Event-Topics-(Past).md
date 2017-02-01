@@ -1,7 +1,6 @@
 # Past Event Topics  
 ## 2017  
-**February**: TBA  
-**January**: TBA  
+**February**: Map Crafts
 
 ## 2016  
 **October**: Informal Get-together  
