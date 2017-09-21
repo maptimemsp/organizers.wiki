@@ -20,7 +20,18 @@ Hooray, now let's enjoy the :pizza:. Yum!
 
 P.S. Here's the [original issue](https://github.com/maptime/maptime-admin/issues/113) filed by Taylor on June 13th, for reference.
 
-# Pizza locations
+# Pizza locations  
+
+## Fridley  
+### Luminfire  
+#### [Papa Johns](https://www.papajohns.com), 763/571-8382 ($)  
+
+#### [Pizza Hut](https://www.pizzahut.com), 651/488-8888 ($)  
+
+#### [Domino's Pizza](https://dominos.com), 763/571-4240 ($)  
+
+#### $5 Pizza, 763/657-0955 ($)  **_Note: Carry-out only_** 
+4633 Central Ave NE, Columbia Heights, MN 55421  
 
 ## Minneapolis  
 ### South Minneapolis (e.g. Washburn Library)  
@@ -35,7 +46,7 @@ P.S. Here's the [original issue](https://github.com/maptime/maptime-admin/issues
 * 2-Liter Cherry Coke  
 
 
-### Uptown (e.g. CoCo Uptown, Walker Library)
+### Uptown (e.g. CoCo Uptown, Walker Library)-
 #### [Galactic Pizza](http://galacticpizza.com/menu/specialty-pizzas), 612/824-9100 ($$)
 * 14" (large) Cheese & Roasted Red Peppers
 * 14" (large) Cheese & Sausage
